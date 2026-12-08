@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=🤖+Engenieure+en+Intelligence+Artificielle;📊+Passionnée+par+la+Data+Science;🐍+Python+%7C+SQL+%7C+Power+BI;🌊+Always+learning%2C+always+growing...)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=🤖+Ingénieure+en+Intelligence+Artificielle;📊+Passionnée+par+la+Data+Science;🐍+Python+%7C+SQL+%7C+Power+BI;🌊+Always+learning%2C+always+growing...)](https://git.io/typing-svg)
 
 <br/>
 
